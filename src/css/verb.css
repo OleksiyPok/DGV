@@ -104,20 +104,28 @@
 .tense-captions,
 .tense-row {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  /* The empty fourth track sets the conditional column apart from past, present and future */
+  grid-template-columns: repeat(3, minmax(0, 1fr)) 4px minmax(0, 1fr);
   gap: 4px;
   width: 100%;
+}
+.tense-captions > :nth-child(4),
+.tense-row > :nth-child(4) {
+  grid-column: 5;
 }
 .tense-captions {
   margin-bottom: -4px;
   font-size: 11px;
   text-align: center;
+  white-space: nowrap;
+  overflow: visible;
   color: var(--text-muted);
 }
 .tense-row + .tense-row {
   margin-top: -4px;
 }
 .tense-btn {
+  width: auto;
   max-width: none;
   height: 40px;
   padding: 0;
