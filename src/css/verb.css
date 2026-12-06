@@ -104,8 +104,7 @@
 .tense-captions,
 .tense-row {
   display: grid;
-  /* The empty fourth track sets the conditional column apart from past, present and future */
-  grid-template-columns: repeat(3, minmax(0, 1fr)) 4px minmax(0, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr)) 8px minmax(0, 1fr);
   gap: 4px;
   width: 100%;
 }

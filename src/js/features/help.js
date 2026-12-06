@@ -4,7 +4,7 @@ import { HELP_DIR, HELP_LANGS, HELP_LANGUAGE_KEY } from "../core/config.js";
 const APP_LANGUAGE = "app"; // "the language of the interface"
 const DEFAULT_LANGUAGE = "en";
 
-// A screenshot that is not added yet: the figure shows a grey placeholder with the file name (see help.css)
+// A screenshot that cannot be loaded: the figure shows a grey placeholder with the file name (see help.css)
 function markMissingImages(page) {
   page.querySelectorAll(".help-shot img").forEach((img) => {
     const markMissing = () => img.closest(".help-shot")?.classList.add("missing");

@@ -140,7 +140,7 @@
   color: var(--text-muted);
 }
 
-/* Screenshot file not added yet: grey placeholder with the file name */
+/* Screenshot that cannot be loaded: grey placeholder with the file name */
 .help-shot.missing img {
   display: none;
 }
