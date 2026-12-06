@@ -1,48 +1,76 @@
 <div class="help-content" lang="ru" dir="ltr">
   <section class="help-section" id="help-about">
     <h2>Назначение программы</h2>
-    <p>Dutch Grammar: Verbs показывает верные формы нидерландского глагола: основные формы, все восемь времён и прочие формы. Это справочник для тех, кто уже умеет пользоваться глаголами.</p>
+    <p>Dutch Grammar: Verbs показывает верные формы нидерландского глагола: основные формы, все восемь времён и прочие формы. Это справочник для тех, кто уже умеет пользоваться глаголами. Введите или произнесите глагол, и программа покажет только верную форму.</p>
   </section>
 
-  <section class="help-section" id="help-search">
-    <h2>Поиск</h2>
-    <p>Введите глагол (инфинитив или любую форму) и нажмите «Search» или Enter. Кнопка микрофона позволяет произнести глагол (если браузер это поддерживает). При следующем запуске снова показывается последний глагол.</p>
-    <p><span class="help-framed"><svg class="help-ico" aria-hidden="true"><use href="#i-info" /></svg></span> <span class="help-framed"><svg class="help-ico" aria-hidden="true"><use href="#i-gear" /></svg></span> <svg class="help-ico" aria-hidden="true"><use href="#i-mode-normal" /></svg> <svg class="help-ico" aria-hidden="true"><use href="#i-mic" /></svg></p>
-  </section>
-
-  <section class="help-section" id="help-tabs">
-    <h2>Вкладки</h2>
-    <p><b>Overzicht</b>: инфинитив, прошедшее время (ед. и мн. число), причастие прошедшего времени, вспомогательный глагол, отделяемость, переходность. <b>Tijden</b>: времена. <b>Overig</b>: повелительное наклонение, причастие настоящего времени, сослагательное наклонение.</p>
+  <section class="help-section" id="help-main">
+    <h2>Главный экран</h2>
     <figure class="help-shot" data-shot="main-overview">
-      <img src="docs/help/img/main-overview.png" alt="Главный экран: обзор" loading="lazy" />
-      <figcaption>Главный экран: обзор</figcaption>
+      <img src="docs/help/img/main-overview.png" alt="Главный экран с пронумерованными элементами" loading="lazy" />
+      <figcaption>Главный экран: вкладка Overzicht</figcaption>
     </figure>
-    <figure class="help-shot" data-shot="other">
-      <img src="docs/help/img/other.png" alt="Прочие формы" loading="lazy" />
-      <figcaption>Прочие формы</figcaption>
-    </figure>
+    <ol class="help-legend">
+      <li value="1"><b>Меню</b> (⋮): Информация, Настройки и «О программе».</li>
+      <li value="2"><span class="help-framed"><svg class="help-ico" aria-hidden="true"><use href="#i-info" /></svg></span> <b>Информация</b>: открывает это окно.</li>
+      <li value="3"><span class="help-framed"><svg class="help-ico" aria-hidden="true"><use href="#i-gear" /></svg></span> <b>Настройки</b>: открывает окно настроек (см. «Настройки»).</li>
+      <li value="4"><svg class="help-ico" aria-hidden="true"><use href="#i-mode-normal" /></svg> <b>Режим</b>: цветовой режим интерфейса: Контраст, Обычный, Вечерний или Ночной. Каждое нажатие включает следующий режим.</li>
+      <li value="5"><b>Поле глагола</b>: введите инфинитив или любую форму глагола. Enter запускает поиск.</li>
+      <li value="6"><b>Микрофон</b> (<svg class="help-ico" aria-hidden="true"><use href="#i-mic" /></svg>): произнесите глагол. Повторное нажатие останавливает ввод. Если браузер не поддерживает голосовой ввод, кнопки нет.</li>
+      <li value="7"><b>Search</b>: ищет глагол. Если несколько глаголов пишутся одинаково, под строкой поиска появляется кнопка для каждого.</li>
+      <li value="8"><b>Вкладки</b>: Overzicht (обзор), Tijden (времена), Overig (прочие формы). Последний выбор запоминается.</li>
+      <li value="9"><b>Основные формы</b>: инфинитив, прошедшее время в единственном и множественном числе, причастие прошедшего времени.</li>
+      <li value="10"><b>Свойства</b>: вспомогательный глагол (zijn, hebben или оба), отделяемость (с частями, например op + staan), переходность.</li>
+    </ol>
   </section>
 
   <section class="help-section" id="help-tenses">
-    <h2>Времена</h2>
-    <p>Восемь кнопок — это времена: верхний ряд — прошедшее, настоящее, будущее, условное (OVT, OTT, OTTT, OVTT); нижний ряд — то же в совершённых временах (VVT, VTT, VTTT, VVTT). Местоимения всегда стоят в одних и тех же семи строках. Если возможны две формы, они стоят в одной строке через косую черту. Строка «vraag» показывает вопросительную форму.</p>
+    <h2>Tijden: времена</h2>
     <figure class="help-shot" data-shot="tenses">
-      <img src="docs/help/img/tenses.png" alt="Времена" loading="lazy" />
-      <figcaption>Времена</figcaption>
+      <img src="docs/help/img/tenses.png" alt="Вкладка времён с пронумерованными элементами" loading="lazy" />
+      <figcaption>Вкладка Tijden</figcaption>
     </figure>
+    <ol class="help-legend">
+      <li value="1"><b>Первый ряд</b>: несовершённые времена (onvoltooid): OVT прошедшее, OTT настоящее, OTTT будущее, OVTT условное.</li>
+      <li value="2"><b>Второй ряд</b>: совершённые времена (voltooid): VVT, VTT, VTTT, VVTT. Нажатая кнопка подсвечена.</li>
+      <li value="3"><b>Название времени</b> по-нидерландски и латинское название под ним.</li>
+      <li value="4"><b>Заголовок блока</b>: «zonder hulpwerkwoord» (без вспомогательного глагола), «met zullen», «met zijn», «met hebben». У отделяемых глаголов в настоящем и прошедшем времени есть второй блок «aaneengeschreven (bijzin)» с формами, написанными слитно. В совершённых временах показаны только те вспомогательные глаголы, которые есть у этого глагола.</li>
+      <li value="5"><b>Местоимения</b>: всегда одни и те же семь строк: ik, jij, u, hij/zij/het, wij, jullie, zij.</li>
+      <li value="6"><b>Формы</b>: в каждой строке своя верная форма. Если возможны две формы, они стоят в той же строке через косую черту. Длинная форма не переносится: вся таблица становится чуть мельче.</li>
+      <li value="7"><b>vraag</b>: вопросительная форма с «jij» (например «sta jij op?»). Показана под каждым временем.</li>
+    </ol>
+  </section>
+
+  <section class="help-section" id="help-other">
+    <h2>Overig: прочие формы</h2>
+    <figure class="help-shot" data-shot="other">
+      <img src="docs/help/img/other.png" alt="Вкладка прочих форм с пронумерованными элементами" loading="lazy" />
+      <figcaption>Вкладка Overig</figcaption>
+    </figure>
+    <ol class="help-legend">
+      <li value="1"><b>gebiedende wijs</b>: повелительное наклонение.</li>
+      <li value="2"><b>tegenwoordig deelwoord</b>: причастие настоящего времени. «(e)» означает, что есть и форма с конечной e.</li>
+      <li value="3"><b>aanvoegende wijs</b>: сослагательное наклонение; несколько форм разделены косой чертой.</li>
+    </ol>
   </section>
 
   <section class="help-section" id="help-settings">
     <h2>Настройки</h2>
-    <p>Язык интерфейса, тема и режим яркости, сброс к значениям по умолчанию. Кнопка яркости на главном экране переключает режим.</p>
+    <p>Окно настроек открывается кнопкой <span class="help-framed"><svg class="help-ico" aria-hidden="true"><use href="#i-gear" /></svg></span> или из меню. Изменения применяются сразу.</p>
     <figure class="help-shot" data-shot="settings">
-      <img src="docs/help/img/settings.png" alt="Настройки" loading="lazy" />
+      <img src="docs/help/img/settings.png" alt="Настройки с пронумерованными элементами" loading="lazy" />
       <figcaption>Настройки</figcaption>
     </figure>
+    <ol class="help-legend">
+      <li value="1"><b>Интерфейс</b>: язык надписей программы.</li>
+      <li value="2"><b>Тема</b>: цветовая палитра программы.</li>
+      <li value="3"><b>Режим</b>: Контраст (ярче и чётче), Обычный, Вечерний или Ночной. Работает вместе с кнопкой режима на главном экране.</li>
+      <li value="4"><b>Сброс</b> (<svg class="help-ico" aria-hidden="true"><use href="#i-reset" /></svg>): возвращает все настройки к исходным значениям.</li>
+    </ol>
   </section>
 
   <section class="help-section" id="help-data">
     <h2>Данные</h2>
-    <p class="help-note">Формы берутся из Woordenlijst Nederlandse Taal (woordenlijst.org, © Nederlandse Taalunie). Составные времена собирает приложение. Для поиска нужен интернет.</p>
+    <p class="help-note">Формы берутся из Woordenlijst Nederlandse Taal (woordenlijst.org, © Nederlandse Taalunie). Составные времена собирает приложение. Для поиска нужен интернет. Все настройки сохраняются в браузере.</p>
   </section>
 </div>

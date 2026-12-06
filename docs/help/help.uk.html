@@ -1,48 +1,76 @@
 <div class="help-content" lang="uk" dir="ltr">
   <section class="help-section" id="help-about">
     <h2>Призначення програми</h2>
-    <p>Dutch Grammar: Verbs показує правильні форми нідерландського дієслова: основні форми, усі вісім часів та інші форми. Це довідник для тих, хто вже вміє користуватися дієсловами.</p>
+    <p>Dutch Grammar: Verbs показує правильні форми нідерландського дієслова: основні форми, усі вісім часів та інші форми. Це довідник для тих, хто вже вміє користуватися дієсловами. Введіть або вимовте дієслово, і програма покаже лише правильну форму.</p>
   </section>
 
-  <section class="help-section" id="help-search">
-    <h2>Пошук</h2>
-    <p>Введіть дієслово (інфінітив або будь-яку форму) і натисніть «Search» або Enter. Кнопка мікрофона дає змогу вимовити дієслово (якщо браузер це підтримує). Під час наступного запуску знову показується останнє дієслово.</p>
-    <p><span class="help-framed"><svg class="help-ico" aria-hidden="true"><use href="#i-info" /></svg></span> <span class="help-framed"><svg class="help-ico" aria-hidden="true"><use href="#i-gear" /></svg></span> <svg class="help-ico" aria-hidden="true"><use href="#i-mode-normal" /></svg> <svg class="help-ico" aria-hidden="true"><use href="#i-mic" /></svg></p>
-  </section>
-
-  <section class="help-section" id="help-tabs">
-    <h2>Вкладки</h2>
-    <p><b>Overzicht</b>: інфінітив, минулий час (однина і множина), дієприкметник минулого часу, допоміжне дієслово, відокремлюваність, перехідність. <b>Tijden</b>: часи. <b>Overig</b>: наказовий спосіб, дієприкметник теперішнього часу, умовний спосіб.</p>
+  <section class="help-section" id="help-main">
+    <h2>Головний екран</h2>
     <figure class="help-shot" data-shot="main-overview">
-      <img src="docs/help/img/main-overview.png" alt="Головний екран: огляд" loading="lazy" />
-      <figcaption>Головний екран: огляд</figcaption>
+      <img src="docs/help/img/main-overview.png" alt="Головний екран з пронумерованими елементами" loading="lazy" />
+      <figcaption>Головний екран: вкладка Overzicht</figcaption>
     </figure>
-    <figure class="help-shot" data-shot="other">
-      <img src="docs/help/img/other.png" alt="Інші форми" loading="lazy" />
-      <figcaption>Інші форми</figcaption>
-    </figure>
+    <ol class="help-legend">
+      <li value="1"><b>Меню</b> (⋮): Інформація, Налаштування та «Про програму».</li>
+      <li value="2"><span class="help-framed"><svg class="help-ico" aria-hidden="true"><use href="#i-info" /></svg></span> <b>Інформація</b>: відкриває це вікно.</li>
+      <li value="3"><span class="help-framed"><svg class="help-ico" aria-hidden="true"><use href="#i-gear" /></svg></span> <b>Налаштування</b>: відкриває вікно налаштувань (див. «Налаштування»).</li>
+      <li value="4"><svg class="help-ico" aria-hidden="true"><use href="#i-mode-normal" /></svg> <b>Режим</b>: кольоровий режим інтерфейсу: Контраст, Звичайний, Вечірній або Нічний. Кожне натискання вмикає наступний режим.</li>
+      <li value="5"><b>Поле дієслова</b>: введіть інфінітив або будь-яку форму дієслова. Enter запускає пошук.</li>
+      <li value="6"><b>Мікрофон</b> (<svg class="help-ico" aria-hidden="true"><use href="#i-mic" /></svg>): вимовте дієслово. Повторне натискання зупиняє введення. Якщо браузер не підтримує голосове введення, кнопки немає.</li>
+      <li value="7"><b>Search</b>: шукає дієслово. Якщо кілька дієслів пишуться однаково, під рядком пошуку з’являється кнопка для кожного.</li>
+      <li value="8"><b>Вкладки</b>: Overzicht (огляд), Tijden (часи), Overig (інші форми). Останній вибір запам’ятовується.</li>
+      <li value="9"><b>Основні форми</b>: інфінітив, минулий час в однині та множині, дієприкметник минулого часу.</li>
+      <li value="10"><b>Властивості</b>: допоміжне дієслово (zijn, hebben або обидва), відокремлюваність (з частинами, наприклад op + staan), перехідність.</li>
+    </ol>
   </section>
 
   <section class="help-section" id="help-tenses">
-    <h2>Часи</h2>
-    <p>Вісім кнопок — це часи: верхній ряд — минулий, теперішній, майбутній, умовний (OVT, OTT, OTTT, OVTT); нижній ряд — те саме в доконаних часах (VVT, VTT, VTTT, VVTT). Займенники завжди стоять в одних і тих самих семи рядках. Якщо можливі дві форми, вони стоять в одному рядку через скісну риску. Рядок «vraag» показує питальну форму.</p>
+    <h2>Tijden: часи</h2>
     <figure class="help-shot" data-shot="tenses">
-      <img src="docs/help/img/tenses.png" alt="Часи" loading="lazy" />
-      <figcaption>Часи</figcaption>
+      <img src="docs/help/img/tenses.png" alt="Вкладка часів з пронумерованими елементами" loading="lazy" />
+      <figcaption>Вкладка Tijden</figcaption>
     </figure>
+    <ol class="help-legend">
+      <li value="1"><b>Перший ряд</b>: недоконані часи (onvoltooid): OVT минулий, OTT теперішній, OTTT майбутній, OVTT умовний.</li>
+      <li value="2"><b>Другий ряд</b>: доконані часи (voltooid): VVT, VTT, VTTT, VVTT. Натиснута кнопка підсвічена.</li>
+      <li value="3"><b>Назва часу</b> нідерландською та латинська назва під нею.</li>
+      <li value="4"><b>Заголовок блоку</b>: «zonder hulpwerkwoord» (без допоміжного дієслова), «met zullen», «met zijn», «met hebben». У відокремлюваних дієслів у теперішньому й минулому часі є другий блок «aaneengeschreven (bijzin)» із формами, написаними разом. У доконаних часах показано лише ті допоміжні дієслова, які є в цього дієслова.</li>
+      <li value="5"><b>Займенники</b>: завжди ті самі сім рядків: ik, jij, u, hij/zij/het, wij, jullie, zij.</li>
+      <li value="6"><b>Форми</b>: у кожному рядку своя правильна форма. Якщо можливі дві форми, вони стоять у тому ж рядку через скісну риску. Довга форма не переноситься: уся таблиця стає трохи дрібнішою.</li>
+      <li value="7"><b>vraag</b>: питальна форма з «jij» (наприклад «sta jij op?»). Показана під кожним часом.</li>
+    </ol>
+  </section>
+
+  <section class="help-section" id="help-other">
+    <h2>Overig: інші форми</h2>
+    <figure class="help-shot" data-shot="other">
+      <img src="docs/help/img/other.png" alt="Вкладка інших форм з пронумерованими елементами" loading="lazy" />
+      <figcaption>Вкладка Overig</figcaption>
+    </figure>
+    <ol class="help-legend">
+      <li value="1"><b>gebiedende wijs</b>: наказовий спосіб.</li>
+      <li value="2"><b>tegenwoordig deelwoord</b>: дієприкметник теперішнього часу. «(e)» означає, що є й форма з кінцевою e.</li>
+      <li value="3"><b>aanvoegende wijs</b>: умовний спосіб; кілька форм розділені скісною рискою.</li>
+    </ol>
   </section>
 
   <section class="help-section" id="help-settings">
     <h2>Налаштування</h2>
-    <p>Мова інтерфейсу, тема і режим яскравості, скидання до значень за замовчуванням. Кнопка яскравості на головному екрані перемикає режим.</p>
+    <p>Вікно налаштувань відкривається кнопкою <span class="help-framed"><svg class="help-ico" aria-hidden="true"><use href="#i-gear" /></svg></span> або з меню. Зміни застосовуються одразу.</p>
     <figure class="help-shot" data-shot="settings">
-      <img src="docs/help/img/settings.png" alt="Налаштування" loading="lazy" />
+      <img src="docs/help/img/settings.png" alt="Налаштування з пронумерованими елементами" loading="lazy" />
       <figcaption>Налаштування</figcaption>
     </figure>
+    <ol class="help-legend">
+      <li value="1"><b>Інтерфейс</b>: мова написів програми.</li>
+      <li value="2"><b>Тема</b>: кольорова палітра програми.</li>
+      <li value="3"><b>Режим</b>: Контраст (яскравіше й чіткіше), Звичайний, Вечірній або Нічний. Працює разом із кнопкою режиму на головному екрані.</li>
+      <li value="4"><b>Скидання</b> (<svg class="help-ico" aria-hidden="true"><use href="#i-reset" /></svg>): повертає всі налаштування до початкових значень.</li>
+    </ol>
   </section>
 
   <section class="help-section" id="help-data">
     <h2>Дані</h2>
-    <p class="help-note">Форми беруться з Woordenlijst Nederlandse Taal (woordenlijst.org, © Nederlandse Taalunie). Складені часи збирає застосунок. Для пошуку потрібен інтернет.</p>
+    <p class="help-note">Форми беруться з Woordenlijst Nederlandse Taal (woordenlijst.org, © Nederlandse Taalunie). Складені часи збирає застосунок. Для пошуку потрібен інтернет. Усі налаштування зберігаються в браузері.</p>
   </section>
 </div>
