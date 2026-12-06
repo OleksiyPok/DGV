@@ -18,6 +18,10 @@ export function createApp({ bus, config, langLoader, store, ui, utils, developer
       else if (ui.isAboutModalOpen()) bus.emit(EventTypes.UI_ABOUT_MODAL_CLOSE);
       else if (ui.isAppHelpModalOpen()) bus.emit(EventTypes.UI_HELP_MODAL_CLOSE);
       else if (ui.isSettingsModalOpen()) bus.emit(EventTypes.UI_SETTINGS_MODAL_CLOSE);
+      else {
+        bus.emit(EventTypes.MIC_ABORT);
+        bus.emit(EventTypes.VERB_CLEAR);
+      }
     }
   }
 
@@ -64,8 +68,6 @@ export function createApp({ bus, config, langLoader, store, ui, utils, developer
     bus.emit(EventTypes.APP_INIT);
     // The saved settings are applied: the page can be shown (see theme-boot.js)
     document.documentElement.classList.remove("app-loading");
-    // The last found verb is shown again
-    if (merged.verb) bus.emit(EventTypes.VERB_SEARCH, { query: merged.verb });
   }
 
   return { init };

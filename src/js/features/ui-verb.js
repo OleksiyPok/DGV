@@ -149,8 +149,11 @@ export function createUiVerb(ctx) {
   // candidates: other spellings to try if the first one finds nothing (voice input)
   async function search(value, candidates = []) {
     const query = cleanQuery(value);
+    if (!query) {
+      clear();
+      return;
+    }
     request?.abort();
-    if (!query) return;
 
     request = new AbortController();
     const own = request;
@@ -194,8 +197,10 @@ export function createUiVerb(ctx) {
     verbs = [];
     status = "";
     view.entry = 0;
+    view.verb = "";
     E.verbInput.value = "";
     E.searchBtn.disabled = false;
+    save();
     render();
   }
 
