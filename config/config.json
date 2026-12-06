@@ -5,15 +5,6 @@
   "tense": "OTT",
   "verb": "",
   "developerMode": false,
-  "tabs": [
-    "overzicht",
-    "tijden",
-    "overig"
-  ],
-  "overzichtItems": [
-    "auxiliary",
-    "separable",
-    "regularity",
-    "transitive"
-  ]
+  "tabs": ["overzicht", "tijden"],
+  "overzichtItems": ["auxiliary", "separable", "regularity", "transitive"]
 }

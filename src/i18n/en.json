@@ -24,7 +24,7 @@
     "helpLanguageApp": "Use app language",
     "verbPlaceholder": "Dutch verb",
     "searchBtnLabel": "Search",
-    "hintText": "Enter a Dutch verb, for example opstaan.",
+    "hintText": "Enter a Dutch verb, for example: “opstaan”, “werken”, “lopen”, “zijn”, “vertellen”.",
     "searchingText": "Searching…",
     "notFoundText": "No verb found. Enter the infinitive or a verb form.",
     "offlineText": "No internet connection.",

@@ -24,7 +24,7 @@
     "helpLanguageApp": "كما في التطبيق",
     "verbPlaceholder": "فعل هولندي",
     "searchBtnLabel": "بحث",
-    "hintText": "أدخل فعلاً هولندياً، مثل opstaan.",
+    "hintText": "أدخل فعلاً هولندياً، مثل: “opstaan”, “werken”, “lopen”, “zijn”, “vertellen”.",
     "searchingText": "جارٍ البحث…",
     "notFoundText": "لم يُعثر على فعل. أدخل المصدر أو صيغة من الفعل.",
     "offlineText": "لا يوجد اتصال بالإنترنت.",

@@ -24,7 +24,7 @@
     "helpLanguageApp": "Как в приложении",
     "verbPlaceholder": "Нидерландский глагол",
     "searchBtnLabel": "Найти",
-    "hintText": "Введите нидерландский глагол, например opstaan.",
+    "hintText": "Введите нидерландский глагол, например: “opstaan”, “werken”, “lopen”, “zijn”, “vertellen”.",
     "searchingText": "Поиск…",
     "notFoundText": "Глагол не найден. Введите инфинитив или форму глагола.",
     "offlineText": "Нет подключения к интернету.",

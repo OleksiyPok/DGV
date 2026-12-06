@@ -24,7 +24,7 @@
     "helpLanguageApp": "Jako v aplikaci",
     "verbPlaceholder": "Nizozemské sloveso",
     "searchBtnLabel": "Hledat",
-    "hintText": "Zadejte nizozemské sloveso, například opstaan.",
+    "hintText": "Zadejte nizozemské sloveso, například: “opstaan”, “werken”, “lopen”, “zijn”, “vertellen”.",
     "searchingText": "Hledání…",
     "notFoundText": "Sloveso nenalezeno. Zadejte infinitiv nebo tvar slovesa.",
     "offlineText": "Není připojení k internetu.",

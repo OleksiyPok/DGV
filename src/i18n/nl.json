@@ -24,7 +24,7 @@
     "helpLanguageApp": "Als app-taal",
     "verbPlaceholder": "Nederlands werkwoord",
     "searchBtnLabel": "Zoeken",
-    "hintText": "Voer een werkwoord in, bijvoorbeeld opstaan.",
+    "hintText": "Voer een werkwoord in, bijvoorbeeld: “opstaan”, “werken”, “lopen”, “zijn”, “vertellen”.",
     "searchingText": "Zoeken…",
     "notFoundText": "Geen werkwoord gevonden. Voer de infinitief of een werkwoordsvorm in.",
     "offlineText": "Geen internetverbinding.",

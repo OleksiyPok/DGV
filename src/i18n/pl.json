@@ -24,7 +24,7 @@
     "helpLanguageApp": "Jak w aplikacji",
     "verbPlaceholder": "Holenderski czasownik",
     "searchBtnLabel": "Szukaj",
-    "hintText": "Wpisz holenderski czasownik, na przykład opstaan.",
+    "hintText": "Wpisz holenderski czasownik, na przykład: “opstaan”, “werken”, “lopen”, “zijn”, “vertellen”.",
     "searchingText": "Szukanie…",
     "notFoundText": "Nie znaleziono czasownika. Wpisz bezokolicznik lub formę czasownika.",
     "offlineText": "Brak połączenia z internetem.",

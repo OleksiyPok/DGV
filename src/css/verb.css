@@ -15,7 +15,7 @@
   border-radius: 8px;
 }
 
-/* Joined square tabs: thin border, no fill when inactive */
+/* Joined tabs: filled like the segmented buttons of the main screen */
 .view-tabs {
   display: flex;
   width: 100%;
@@ -25,20 +25,28 @@
   flex: 1 1 0;
   min-width: 0;
   max-width: none;
-  height: 34px;
+  height: 36px;
   padding: 0;
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 700;
-  background: none;
-  border: 1px solid var(--border-strong);
+  line-height: 1;
   border-radius: 0;
+  transition:
+    background-color 0.3s ease,
+    border-color 0.3s ease;
 }
 .view-tab + .view-tab {
-  margin-inline-start: -1px;
+  margin-inline-start: -2px;
 }
-.view-tab:hover {
-  background: var(--surface-hover);
-  border-color: var(--border-strong);
+.view-tab:first-child {
+  border-radius: 6px 0 0 6px;
+}
+.view-tab:last-child {
+  border-radius: 0 6px 6px 0;
+}
+.view-tab.active {
+  position: relative;
+  z-index: 1;
 }
 .view-tab.active,
 .choice-btn.active,
@@ -47,9 +55,9 @@
   background: var(--primary);
   border-color: var(--primary-active);
 }
-.view-tab.active {
-  position: relative;
-  z-index: 1;
+.view-tab.active:hover {
+  background: var(--primary-hover);
+  border-color: var(--primary-active);
 }
 
 .verb-panel {

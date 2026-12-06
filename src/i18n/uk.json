@@ -24,7 +24,7 @@
     "helpLanguageApp": "Як у застосунку",
     "verbPlaceholder": "Нідерландське дієслово",
     "searchBtnLabel": "Шукати",
-    "hintText": "Введіть нідерландське дієслово, наприклад opstaan.",
+    "hintText": "Введіть нідерландське дієслово, наприклад: “opstaan”, “werken”, “lopen”, “zijn”, “vertellen”.",
     "searchingText": "Пошук…",
     "notFoundText": "Дієслово не знайдено. Введіть інфінітив або форму дієслова.",
     "offlineText": "Немає підключення до інтернету.",

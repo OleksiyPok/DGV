@@ -95,12 +95,33 @@ function separableParts(infinitive, present) {
   return particle && infinitive.startsWith(particle) ? `${particle} + ${infinitive.slice(particle.length)}` : "";
 }
 
-// "regelmatig" when the past tense ends in -te/-de and the participle in -t/-d, otherwise "onregelmatig"
-function readRegularity(past, participle) {
-  const stem = String(past || "").split(" / ")[0].split(" ")[0];
-  const last = String(participle || "").split(" / ")[0];
-  if (!stem || !last) return "";
-  return /(te|de)$/.test(stem) && /[td]$/.test(last) ? "regelmatig" : "onregelmatig";
+const INSEPARABLE_PREFIXES = ["be", "ge", "er", "her", "ont", "ver"];
+const KOFSCHIP = /(t|k|f|s|ch|p|x)$/;
+
+const firstVariant = (text) => String(text || "").split(" / ");
+
+// Weak verb model: past = stem + te/de, participle = ge- + stem + t/d (no ge- after an inseparable prefix).
+// The stem is the "ik" form of the present tense; te/de follows from the stem of the infinitive ('t kofschip).
+function readRegularity(infinitive, particle, present, past, participle) {
+  const base = particle && infinitive.startsWith(particle) ? infinitive.slice(particle.length) : infinitive;
+  const stems = firstVariant(present).map((f) => f.split(" ")[0]).filter(Boolean);
+  const pasts = firstVariant(past).map((f) => f.split(" ")[0]).filter(Boolean);
+  const participles = firstVariant(participle).filter(Boolean);
+  if (!base || !stems.length || !pasts.length || !participles.length) return "";
+
+  const root = base.replace(/en$/, "").replace(/n$/, "");
+  const soft = KOFSCHIP.test(root) ? "t" : "d";
+  const prefixed = INSEPARABLE_PREFIXES.some((prefix) => base.startsWith(prefix));
+
+  const weakPast = stems.some((stem) => pasts.includes(`${stem}${soft}e`));
+  const weakParticiple = stems.some((stem) => {
+    const ending = stem.endsWith(soft) ? "" : soft;
+    const core = `${stem}${ending}`;
+    const wanted = prefixed ? [core, `ge${core}`] : [`ge${core}`];
+    return wanted.some((form) => participles.includes(`${particle || ""}${form}`));
+  });
+
+  return weakPast && weakParticiple ? "regelmatig" : "onregelmatig";
 }
 
 // entry = one verb of the dictionary (see features/lookup.js) -> everything the screen shows
@@ -125,14 +146,16 @@ export function buildVerb(entry) {
 
   const imperative = splitForms(group("gebiedende wijs"), separable).main;
 
+  const parts = separable ? separableParts(infinitive, present) : "";
+
   return {
     lemma: entry.lemma,
     gloss: entry.gloss,
     infinitive,
     separable,
-    parts: separable ? separableParts(infinitive, present) : "",
+    parts,
     transitive: readTransitive(entry),
-    regularity: readRegularity(past.main[0], participle),
+    regularity: readRegularity(infinitive, parts.split(" + ")[0], present.main[0], past.main[0], participle),
     auxiliaries: readAuxiliaries(entry),
     present,
     past,

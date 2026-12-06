@@ -24,7 +24,7 @@
     "helpLanguageApp": "Come nell’app",
     "verbPlaceholder": "Verbo olandese",
     "searchBtnLabel": "Cerca",
-    "hintText": "Inserisci un verbo olandese, per esempio opstaan.",
+    "hintText": "Inserisci un verbo olandese, per esempio: “opstaan”, “werken”, “lopen”, “zijn”, “vertellen”.",
     "searchingText": "Ricerca…",
     "notFoundText": "Nessun verbo trovato. Inserisci l’infinito o una forma del verbo.",
     "offlineText": "Nessuna connessione a Internet.",

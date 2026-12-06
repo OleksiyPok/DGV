@@ -24,7 +24,7 @@
     "helpLanguageApp": "Uygulama dili",
     "verbPlaceholder": "Felemenkçe fiil",
     "searchBtnLabel": "Ara",
-    "hintText": "Felemenkçe bir fiil yazın, örneğin opstaan.",
+    "hintText": "Felemenkçe bir fiil yazın, örneğin: “opstaan”, “werken”, “lopen”, “zijn”, “vertellen”.",
     "searchingText": "Aranıyor…",
     "notFoundText": "Fiil bulunamadı. Mastarı veya bir fiil biçimini yazın.",
     "offlineText": "İnternet bağlantısı yok.",
