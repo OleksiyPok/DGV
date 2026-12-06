@@ -23,11 +23,13 @@ export function createSpeech({ bus, ui }) {
     rec.lang = SPEECH_LANG;
     rec.continuous = false;
     rec.interimResults = false;
+    rec.maxAlternatives = 5;
 
     rec.onresult = (event) => {
-      // One verb is expected: "op staan" is heard as two words
-      const query = event.results[0][0].transcript.trim().replace(/^(te|zich)\s+/i, "").replace(/\s+/g, "");
-      bus.emit(EventTypes.VERB_SEARCH, { query });
+      // The recognised alternatives, best first; "op staan" may also be meant as one word "opstaan"
+      const heard = Array.from(event.results[0], (alt) => alt.transcript.trim()).filter(Boolean);
+      const candidates = heard.flatMap((text) => [text, text.replace(/\s+/g, "")]);
+      if (candidates.length) bus.emit(EventTypes.VERB_SEARCH, { query: candidates[0], candidates });
     };
 
     rec.onerror = (event) => {

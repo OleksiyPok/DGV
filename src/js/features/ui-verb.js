@@ -139,7 +139,8 @@ export function createUiVerb(ctx) {
 
   /* ---------- Search ---------- */
 
-  async function search(value) {
+  // candidates: other spellings to try if the first one finds nothing (voice input)
+  async function search(value, candidates = []) {
     const query = cleanQuery(value);
     request?.abort();
     if (!query) return;
@@ -153,13 +154,22 @@ export function createUiVerb(ctx) {
     render();
 
     try {
-      const found = await lookupVerb(query, own.signal);
+      let found = await lookupVerb(query, own.signal);
+      let used = query;
+      const others = [...new Set(candidates.map(cleanQuery))].filter((c) => c && c !== query).slice(0, 5);
+      for (const other of others) {
+        if (found.length) break;
+        if (own !== request) return;
+        found = await lookupVerb(other, own.signal);
+        used = other;
+      }
       if (own !== request) return; // a newer search has been started
+      if (found.length) E.verbInput.value = used;
       verbs = found.map(buildVerb);
       view.entry = 0;
       status = verbs.length ? "" : "notFoundText";
       if (verbs.length) {
-        view.verb = query;
+        view.verb = used;
         save();
       }
     } catch (err) {
@@ -219,7 +229,7 @@ export function createUiVerb(ctx) {
 
     window.addEventListener("resize", () => !status && verb() && fit());
 
-    bus.on(EventTypes.VERB_SEARCH, ({ query }) => search(query));
+    bus.on(EventTypes.VERB_SEARCH, ({ query, candidates }) => search(query, candidates));
     bus.on(EventTypes.VERB_CLEAR, clear);
   }
 
