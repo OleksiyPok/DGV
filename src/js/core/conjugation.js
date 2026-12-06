@@ -95,6 +95,14 @@ function separableParts(infinitive, present) {
   return particle && infinitive.startsWith(particle) ? `${particle} + ${infinitive.slice(particle.length)}` : "";
 }
 
+// "regelmatig" when the past tense ends in -te/-de and the participle in -t/-d, otherwise "onregelmatig"
+function readRegularity(past, participle) {
+  const stem = String(past || "").split(" / ")[0].split(" ")[0];
+  const last = String(participle || "").split(" / ")[0];
+  if (!stem || !last) return "";
+  return /(te|de)$/.test(stem) && /[td]$/.test(last) ? "regelmatig" : "onregelmatig";
+}
+
 // entry = one verb of the dictionary (see features/lookup.js) -> everything the screen shows
 export function buildVerb(entry) {
   const rows = entry.rows.filter((r) => !r.arch && r.form);
@@ -124,6 +132,7 @@ export function buildVerb(entry) {
     separable,
     parts: separable ? separableParts(infinitive, present) : "",
     transitive: readTransitive(entry),
+    regularity: readRegularity(past.main[0], participle),
     auxiliaries: readAuxiliaries(entry),
     present,
     past,

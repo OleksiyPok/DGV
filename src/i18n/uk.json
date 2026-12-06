@@ -29,7 +29,8 @@
     "notFoundText": "Дієслово не знайдено. Введіть інфінітив або форму дієслова.",
     "offlineText": "Немає підключення до інтернету.",
     "lookupError": "Словник недоступний. Спробуйте пізніше.",
-    "aboutDescription": "Dutch Grammar: Verbs показує форми нідерландського дієслова в усіх часах. Дані: Woordenlijst Nederlandse Taal."
+    "aboutDescription": "Dutch Grammar: Verbs показує форми нідерландського дієслова в усіх часах. Дані: Woordenlijst Nederlandse Taal.",
+    "tabsTitle": "Вкладки"
   },
   "languages": {
     "en": "Англійська",

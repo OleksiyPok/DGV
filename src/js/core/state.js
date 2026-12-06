@@ -1,5 +1,5 @@
 // Settings: current values, defaults and saving to localStorage
-import { STORAGE_KEY, VIEWS } from "./config.js";
+import { OVERZICHT_ITEMS, STORAGE_KEY, VIEWS } from "./config.js";
 import { TENSE_IDS } from "./conjugation.js";
 import { THEME_VALUES, resolveThemaKey } from "./theme-registry.js";
 import { EventTypes } from "./event-types.js";
@@ -32,6 +32,9 @@ export function createState({ bus, config }) {
   const pick = (list, value, fallback) => (list.includes(value) ? value : fallback);
   const word = (value, fallback) => (typeof value === "string" ? value : String(fallback || ""));
 
+  // The known values of a list, in the fixed order; anything else is dropped
+  const subset = (list, value, fallback) => (Array.isArray(value) ? list.filter((x) => value.includes(x)) : fallback);
+
   // Complete, checked settings: saved values on top of the defaults
   function mergeWithDefaults(stored, defaults) {
     const src = stored && typeof stored === "object" ? stored : {};
@@ -39,6 +42,9 @@ export function createState({ bus, config }) {
     return {
       uiLang: pick(config.UI_LANGS, src.uiLang, base.uiLang),
       thema: pick(THEME_VALUES, resolveThemaKey(src.thema), base.thema),
+      // At least one tab stays visible
+      tabs: ((tabs) => (tabs.length ? tabs : VIEWS.slice()))(subset(VIEWS, src.tabs, subset(VIEWS, base.tabs, VIEWS.slice()))),
+      overzichtItems: subset(OVERZICHT_ITEMS, src.overzichtItems, subset(OVERZICHT_ITEMS, base.overzichtItems, OVERZICHT_ITEMS.slice())),
       view: pick(VIEWS, src.view, base.view),
       tense: pick(TENSE_IDS, src.tense, base.tense),
       verb: word(src.verb, base.verb),

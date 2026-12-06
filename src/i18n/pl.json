@@ -29,7 +29,8 @@
     "notFoundText": "Nie znaleziono czasownika. Wpisz bezokolicznik lub formę czasownika.",
     "offlineText": "Brak połączenia z internetem.",
     "lookupError": "Słownik jest niedostępny. Spróbuj ponownie później.",
-    "aboutDescription": "Dutch Grammar: Verbs pokazuje formy holenderskiego czasownika we wszystkich czasach. Dane: Woordenlijst Nederlandse Taal."
+    "aboutDescription": "Dutch Grammar: Verbs pokazuje formy holenderskiego czasownika we wszystkich czasach. Dane: Woordenlijst Nederlandse Taal.",
+    "tabsTitle": "Karty"
   },
   "languages": {
     "en": "Angielski",

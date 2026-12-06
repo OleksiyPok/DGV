@@ -29,7 +29,8 @@
     "notFoundText": "Kein Verb gefunden. Gib den Infinitiv oder eine Verbform ein.",
     "offlineText": "Keine Internetverbindung.",
     "lookupError": "Das Wörterbuch ist nicht erreichbar. Versuche es später erneut.",
-    "aboutDescription": "Dutch Grammar: Verbs zeigt die Formen eines niederländischen Verbs in allen Zeiten. Daten: Woordenlijst Nederlandse Taal."
+    "aboutDescription": "Dutch Grammar: Verbs zeigt die Formen eines niederländischen Verbs in allen Zeiten. Daten: Woordenlijst Nederlandse Taal.",
+    "tabsTitle": "Registerkarten"
   },
   "languages": {
     "en": "Englisch",

@@ -30,6 +30,7 @@ export function createUiLabels(ctx) {
       E.verbInput.setAttribute("aria-label", t.verbPlaceholder);
     }
     setText(E.searchBtn, t.searchBtnLabel);
+    setText(E.tabsLabel, t.tabsTitle);
     setTitle(E.micBtn, t.micBtnTitle);
 
     setTitle(E.helpAppBtn, t.helpBtnTitle);

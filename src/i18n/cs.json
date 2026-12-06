@@ -29,7 +29,8 @@
     "notFoundText": "Sloveso nenalezeno. Zadejte infinitiv nebo tvar slovesa.",
     "offlineText": "Není připojení k internetu.",
     "lookupError": "Slovník není dostupný. Zkuste to později.",
-    "aboutDescription": "Dutch Grammar: Verbs zobrazuje tvary nizozemského slovesa ve všech časech. Data: Woordenlijst Nederlandse Taal."
+    "aboutDescription": "Dutch Grammar: Verbs zobrazuje tvary nizozemského slovesa ve všech časech. Data: Woordenlijst Nederlandse Taal.",
+    "tabsTitle": "Karty"
   },
   "languages": {
     "en": "Angličtina",

@@ -78,3 +78,29 @@
   white-space: nowrap;
   user-select: none;
 }
+
+/* Switches of the shown tabs and rows */
+.option-title {
+  font-weight: 600;
+  font-size: 0.95em;
+  color: var(--text-muted);
+  user-select: none;
+}
+.option-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.option-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+.option-checkbox {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  cursor: pointer;
+}

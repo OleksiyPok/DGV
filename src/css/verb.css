@@ -173,3 +173,8 @@
   color: var(--text-muted);
   border-top: 1px solid var(--border-color);
 }
+
+.view-tabs[hidden],
+.view-tab[hidden] {
+  display: none;
+}

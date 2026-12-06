@@ -1,7 +1,7 @@
 // Constants and the default settings (config/config.json).
 
 // Shown on the main screen (change it with every change of the app)
-export const APP_VERSION = "1.2.5";
+export const APP_VERSION = "1.3.1";
 
 // Key of the saved settings in localStorage
 export const STORAGE_KEY = "DGV-settings";
@@ -39,6 +39,9 @@ export const SPEECH_LANG = "nl-NL";
 
 // Tabs of the main screen
 export const VIEWS = Object.freeze(["overzicht", "tijden", "overig"]);
+
+// Rows of the second block of the "Overzicht" tab that can be switched off
+export const OVERZICHT_ITEMS = Object.freeze(["auxiliary", "separable", "regularity", "transitive"]);
 
 // Default settings come only from config/config.json.
 // config.json: common values; the "mobile" block overrides them on phones and tablets.

@@ -46,6 +46,11 @@ export function createUI({ bus, store, config, langLoader, utils }) {
   function applySettingsToUI(s) {
     elements.uiLangSelect.value = s.uiLang;
     view.view = s.view;
+    view.tabs = s.tabs;
+    view.overzichtItems = s.overzichtItems;
+    document.querySelectorAll(".option-checkbox").forEach((box) => {
+      box.checked = (box.dataset.group === "tabs" ? s.tabs : s.overzichtItems).includes(box.dataset.key);
+    });
     view.tense = s.tense;
     view.verb = s.verb;
     theme.applyThemeFromSettings({ thema: s.thema });
@@ -57,6 +62,8 @@ export function createUI({ bus, store, config, langLoader, utils }) {
     return {
       uiLang: elements.uiLangSelect.value,
       thema: theme.getThemaFromSelects() || store.getSettings().thema,
+      tabs: view.tabs,
+      overzichtItems: view.overzichtItems,
       view: view.view,
       tense: view.tense,
       verb: view.verb,
@@ -87,6 +94,17 @@ export function createUI({ bus, store, config, langLoader, utils }) {
       theme.nextThemaMode();
       onThemaChange();
     });
+    document.querySelectorAll(".option-checkbox").forEach((box) =>
+      box.addEventListener("change", () => {
+        const checked = (group) => Array.from(document.querySelectorAll(`.option-checkbox[data-group="${group}"]:checked`), (b) => b.dataset.key);
+        // At least one tab stays visible
+        if (box.dataset.group === "tabs" && !checked("tabs").length) box.checked = true;
+        view.tabs = checked("tabs");
+        view.overzichtItems = checked("items");
+        saveFromUI();
+        verbScreen.render();
+      }),
+    );
     E.resetSettingsBtn.addEventListener("click", () => bus.emit(EventTypes.SETTINGS_RESET));
     E.micBtn.addEventListener("click", () => bus.emit(EventTypes.MIC_TOGGLE));
   }

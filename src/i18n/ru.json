@@ -29,7 +29,8 @@
     "notFoundText": "Глагол не найден. Введите инфинитив или форму глагола.",
     "offlineText": "Нет подключения к интернету.",
     "lookupError": "Словарь недоступен. Попробуйте позже.",
-    "aboutDescription": "Dutch Grammar: Verbs показывает формы нидерландского глагола во всех временах. Данные: Woordenlijst Nederlandse Taal."
+    "aboutDescription": "Dutch Grammar: Verbs показывает формы нидерландского глагола во всех временах. Данные: Woordenlijst Nederlandse Taal.",
+    "tabsTitle": "Вкладки"
   },
   "languages": {
     "en": "Английский",

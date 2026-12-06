@@ -29,7 +29,8 @@
     "notFoundText": "No se encontró ningún verbo. Escribe el infinitivo o una forma del verbo.",
     "offlineText": "Sin conexión a Internet.",
     "lookupError": "El diccionario no está disponible. Inténtalo más tarde.",
-    "aboutDescription": "Dutch Grammar: Verbs muestra las formas de un verbo neerlandés en todos los tiempos. Datos: Woordenlijst Nederlandse Taal."
+    "aboutDescription": "Dutch Grammar: Verbs muestra las formas de un verbo neerlandés en todos los tiempos. Datos: Woordenlijst Nederlandse Taal.",
+    "tabsTitle": "Pestañas"
   },
   "languages": {
     "en": "Inglés",

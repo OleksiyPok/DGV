@@ -4,5 +4,16 @@
   "view": "overzicht",
   "tense": "OTT",
   "verb": "",
-  "developerMode": false
+  "developerMode": false,
+  "tabs": [
+    "overzicht",
+    "tijden",
+    "overig"
+  ],
+  "overzichtItems": [
+    "auxiliary",
+    "separable",
+    "regularity",
+    "transitive"
+  ]
 }

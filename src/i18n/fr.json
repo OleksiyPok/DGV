@@ -29,7 +29,8 @@
     "notFoundText": "Aucun verbe trouvé. Saisissez l’infinitif ou une forme du verbe.",
     "offlineText": "Pas de connexion Internet.",
     "lookupError": "Le dictionnaire n’est pas disponible. Réessayez plus tard.",
-    "aboutDescription": "Dutch Grammar: Verbs affiche les formes d’un verbe néerlandais à tous les temps. Données : Woordenlijst Nederlandse Taal."
+    "aboutDescription": "Dutch Grammar: Verbs affiche les formes d’un verbe néerlandais à tous les temps. Données : Woordenlijst Nederlandse Taal.",
+    "tabsTitle": "Onglets"
   },
   "languages": {
     "en": "Anglais",

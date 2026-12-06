@@ -29,7 +29,8 @@
     "notFoundText": "Geen werkwoord gevonden. Voer de infinitief of een werkwoordsvorm in.",
     "offlineText": "Geen internetverbinding.",
     "lookupError": "Het woordenboek is niet beschikbaar. Probeer het later opnieuw.",
-    "aboutDescription": "Dutch Grammar: Verbs toont de vormen van een Nederlands werkwoord in alle tijden. Gegevens: Woordenlijst Nederlandse Taal."
+    "aboutDescription": "Dutch Grammar: Verbs toont de vormen van een Nederlands werkwoord in alle tijden. Gegevens: Woordenlijst Nederlandse Taal.",
+    "tabsTitle": "Tabbladen"
   },
   "languages": {
     "en": "Engels",

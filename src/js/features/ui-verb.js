@@ -1,5 +1,5 @@
 // The main screen below the search row: choice of the verb, tabs, tense buttons and the tables.
-import { VIEWS } from "../core/config.js";
+import { OVERZICHT_ITEMS, VIEWS } from "../core/config.js";
 import { PERSONS, TENSES, buildTense, buildVerb } from "../core/conjugation.js";
 import { EventTypes } from "../core/event-types.js";
 import { cleanQuery, lookupVerb } from "./lookup.js";
@@ -33,6 +33,13 @@ export function createUiVerb(ctx) {
   /* ---------- Rendering ---------- */
 
   function renderOverview(v) {
+    const rows = {
+      auxiliary: ["hulpwerkwoord", v.auxiliaries.join(" / ")],
+      separable: ["scheidbaar", v.separable ? (v.parts ? `ja (${v.parts})` : "ja") : "nee"],
+      regularity: ["type", v.regularity],
+      transitive: ["overgankelijk", v.transitive],
+    };
+    const info = OVERZICHT_ITEMS.filter((key) => view.overzichtItems.includes(key)).map((key) => rows[key]);
     return [
       pairCard("pair-card-main", [
         ["infinitief", v.infinitive],
@@ -40,11 +47,7 @@ export function createUiVerb(ctx) {
         ["verleden tijd, meervoud", v.past.main[4]],
         ["voltooid deelwoord", v.participle],
       ]),
-      pairCard("pair-card-info", [
-        ["hulpwerkwoord", v.auxiliaries.join(" / ")],
-        ["scheidbaar", v.separable ? (v.parts ? `ja (${v.parts})` : "ja") : "nee"],
-        ["overgankelijk", v.transitive],
-      ]),
+      ...(info.length ? [pairCard("pair-card-info", info)] : []),
     ];
   }
 
@@ -122,7 +125,11 @@ export function createUiVerb(ctx) {
   function render() {
     const v = verb();
     renderChoice();
+    // The shown tab is always one of the tabs chosen in the settings
+    if (!view.tabs.includes(view.view)) view.view = view.tabs[0] || VIEWS[0];
+    E.viewTabs.hidden = view.tabs.length < 2;
     E.viewTabs.querySelectorAll(".view-tab").forEach((tab) => {
+      tab.hidden = !view.tabs.includes(tab.dataset.view);
       const active = tab.dataset.view === view.view;
       tab.classList.toggle("active", active);
       tab.setAttribute("aria-selected", String(active));

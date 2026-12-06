@@ -29,7 +29,8 @@
     "notFoundText": "Nenhum verbo encontrado. Digite o infinitivo ou uma forma do verbo.",
     "offlineText": "Sem ligação à internet.",
     "lookupError": "O dicionário não está disponível. Tente novamente mais tarde.",
-    "aboutDescription": "Dutch Grammar: Verbs mostra as formas de um verbo neerlandês em todos os tempos. Dados: Woordenlijst Nederlandse Taal."
+    "aboutDescription": "Dutch Grammar: Verbs mostra as formas de um verbo neerlandês em todos os tempos. Dados: Woordenlijst Nederlandse Taal.",
+    "tabsTitle": "Separadores"
   },
   "languages": {
     "en": "Inglês",

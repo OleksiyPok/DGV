@@ -29,7 +29,8 @@
     "notFoundText": "Fiil bulunamadı. Mastarı veya bir fiil biçimini yazın.",
     "offlineText": "İnternet bağlantısı yok.",
     "lookupError": "Sözlüğe ulaşılamıyor. Daha sonra tekrar deneyin.",
-    "aboutDescription": "Dutch Grammar: Verbs, bir Felemenkçe fiilin tüm zamanlardaki biçimlerini gösterir. Veri: Woordenlijst Nederlandse Taal."
+    "aboutDescription": "Dutch Grammar: Verbs, bir Felemenkçe fiilin tüm zamanlardaki biçimlerini gösterir. Veri: Woordenlijst Nederlandse Taal.",
+    "tabsTitle": "Sekmeler"
   },
   "languages": {
     "en": "İngilizce",

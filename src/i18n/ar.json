@@ -29,7 +29,8 @@
     "notFoundText": "لم يُعثر على فعل. أدخل المصدر أو صيغة من الفعل.",
     "offlineText": "لا يوجد اتصال بالإنترنت.",
     "lookupError": "القاموس غير متاح. حاول لاحقاً.",
-    "aboutDescription": "يعرض Dutch Grammar: Verbs صيغ الفعل الهولندي في جميع الأزمنة. البيانات: Woordenlijst Nederlandse Taal."
+    "aboutDescription": "يعرض Dutch Grammar: Verbs صيغ الفعل الهولندي في جميع الأزمنة. البيانات: Woordenlijst Nederlandse Taal.",
+    "tabsTitle": "علامات التبويب"
   },
   "languages": {
     "en": "الإنجليزية",

@@ -29,7 +29,8 @@
     "notFoundText": "No verb found. Enter the infinitive or a verb form.",
     "offlineText": "No internet connection.",
     "lookupError": "The dictionary is not available. Try again later.",
-    "aboutDescription": "Dutch Grammar: Verbs shows the forms of a Dutch verb in all tenses. Data: Woordenlijst Nederlandse Taal."
+    "aboutDescription": "Dutch Grammar: Verbs shows the forms of a Dutch verb in all tenses. Data: Woordenlijst Nederlandse Taal.",
+    "tabsTitle": "Tabs"
   },
   "languages": {
     "en": "English",
