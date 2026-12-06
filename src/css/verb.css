@@ -1,0 +1,168 @@
+/* ---------- Choice, tabs, tense buttons and tables of the verb ---------- */
+.verb-choice {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  width: 100%;
+}
+.verb-choice:not(:empty) {
+  margin-top: 8px;
+}
+.choice-btn {
+  width: auto;
+  max-width: 100%;
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+/* Joined square tabs: thin border, no fill when inactive */
+.view-tabs {
+  display: flex;
+  width: 100%;
+  margin-top: 16px;
+}
+.view-tab {
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: none;
+  height: 34px;
+  padding: 0;
+  font-size: 14px;
+  font-weight: 700;
+  background: none;
+  border: 1px solid var(--border-strong);
+  border-radius: 0;
+}
+.view-tab + .view-tab {
+  margin-inline-start: -1px;
+}
+.view-tab:hover {
+  background: var(--surface-hover);
+  border-color: var(--border-strong);
+}
+.view-tab.active,
+.choice-btn.active,
+.tense-btn.active {
+  color: var(--primary-text);
+  background: var(--primary);
+  border-color: var(--primary-active);
+}
+.view-tab.active {
+  position: relative;
+  z-index: 1;
+}
+
+.verb-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  padding-top: 8px;
+  /* The forms are always Dutch */
+  direction: ltr;
+}
+.verb-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  background: var(--surface-color);
+  border: 2px solid var(--border-color);
+  border-radius: 18px;
+}
+.verb-status {
+  padding: 20px 14px;
+  line-height: 1.45;
+  text-align: center;
+  direction: inherit;
+}
+
+/* "name - value" cards (Overzicht, Overig) */
+.verb-card.pair-card {
+  display: grid;
+  grid-template-columns: minmax(0, 170px) minmax(0, 1fr);
+  align-items: baseline;
+  gap: 16px 8px;
+  padding: 16px 12px;
+}
+.pair-name {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+.pair-card-main .pair-value {
+  font-size: calc(20px * var(--fit, 1));
+  font-weight: 700;
+}
+.pair-card-info .pair-value {
+  font-size: calc(17px * var(--fit, 1));
+}
+.fit {
+  min-width: 0;
+  white-space: nowrap;
+}
+
+/* Tense buttons */
+.tense-captions,
+.tense-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 4px;
+  width: 100%;
+}
+.tense-captions {
+  margin-bottom: -4px;
+  font-size: 11px;
+  text-align: center;
+  color: var(--text-muted);
+}
+.tense-row + .tense-row {
+  margin-top: -4px;
+}
+.tense-btn {
+  max-width: none;
+  height: 40px;
+  padding: 0;
+  font-size: 15px;
+  font-weight: 800;
+  border-radius: 8px;
+}
+
+/* Table of one tense */
+.tense-card {
+  gap: 6px;
+  padding: 10px 8px;
+}
+.tense-head {
+  display: flex;
+  flex-direction: column;
+}
+.tense-latin {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+.form-title {
+  padding-top: 4px;
+  font-size: 13px;
+  font-weight: 800;
+  border-top: 1px solid var(--border-color);
+}
+.form-table {
+  display: grid;
+  grid-template-columns: 78px minmax(0, 1fr);
+  grid-auto-rows: 21px;
+  align-items: center;
+  column-gap: 6px;
+  font-size: 15px;
+}
+.form-person {
+  color: var(--text-muted);
+}
+.form-value {
+  font-size: calc(15px * var(--fit, 1));
+  font-weight: 600;
+}
+.form-question {
+  padding-top: 4px;
+  font-size: calc(13px * var(--fit, 1));
+  color: var(--text-muted);
+  border-top: 1px solid var(--border-color);
+}

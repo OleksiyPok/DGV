@@ -1,0 +1,55 @@
+/* ---------- Search row: verb field, microphone, "Search" ---------- */
+.section-block-source {
+  width: 100%;
+  padding-top: 8px;
+}
+.search-row {
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+  width: 100%;
+}
+.verb-input {
+  flex: 1 1 0;
+  width: auto;
+  min-width: 0;
+  height: 44px;
+  padding: 0 12px;
+  font-size: 20px;
+  text-align: left;
+  background: var(--surface-color);
+  border: 2px solid var(--border-color);
+  border-radius: 8px;
+}
+.verb-input::placeholder {
+  color: var(--text-placeholder);
+}
+.verb-input:focus {
+  border-color: var(--border-focus);
+}
+.search-row .mic-btn {
+  flex: none;
+  width: 44px;
+  max-width: none;
+  height: 44px;
+  border-radius: 8px;
+}
+.search-row .mic-btn .ico {
+  width: 22px;
+  height: 22px;
+  stroke-width: 2;
+}
+.search-row .mic-btn.mic-active {
+  background: var(--danger-bg);
+  border-color: var(--danger);
+}
+.search-btn {
+  flex: none;
+  width: auto;
+  min-width: 80px;
+  max-width: none;
+  height: 44px;
+  padding: 0 14px;
+  font-size: 16px;
+  border-radius: 8px;
+}
