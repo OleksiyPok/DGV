@@ -15,12 +15,13 @@ Gib ein Verb ein oder sprich es und lies die richtige Form.
 - Stammformen, alle acht Zeiten, Imperativ, Partizipien und Konjunktiv.
 - Immer dieselben sieben Pronomenzeilen; Nebenformen in derselben Zeile.
 - Trennbare Verben mit beiden Schreibweisen und die Frageform.
+- Drei Registerkarten: Überblick, Zeiten und weitere Formen; Eigenschaften des Verbs: hebben oder zijn, trennbar, regelmäßig oder unregelmäßig, transitiv.
 - Spracheingabe des Verbs.
 - Läuft auf Handys und Computern, in 13 Oberflächensprachen, mit 10 Farbthemen in vier Modi.
 
 ## Einstellungen
 
-Das Einstellungsfenster enthält die Oberflächensprache, Thema und Modus sowie das Zurücksetzen auf die Standardwerte.
+In den Einstellungen wählst du, welche Registerkarten und Eigenschaften angezeigt werden, die Oberflächensprache, das Thema und den Modus. Alles lässt sich auf die Standardwerte zurücksetzen.
 
 <img src="img/settings.png" alt="Einstellungen" width="360">
 

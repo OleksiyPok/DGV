@@ -15,12 +15,13 @@ Type or say a verb and read the correct form.
 - Principal parts, all eight tenses, imperative, participles and subjunctive.
 - Always the same seven pronoun rows; alternative forms in one row.
 - Separable verbs with both spellings and the question form.
+- Three tabs: overview, tenses and other forms; properties of the verb: hebben or zijn, separable, regular or irregular, transitive.
 - Voice input of the verb.
 - Works on phones and computers, in 13 interface languages, with 10 colour themes in four modes.
 
 ## Settings
 
-The settings window holds the interface language, the theme and mode, and a reset to defaults.
+In the settings you choose which tabs and properties are shown, the interface language, the theme and the mode. Everything can be reset to the defaults.
 
 <img src="img/settings.png" alt="Settings" width="360">
 

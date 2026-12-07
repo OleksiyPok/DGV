@@ -15,12 +15,13 @@ Typ of zeg een werkwoord en lees de juiste vorm.
 - Hoofdvormen, alle acht de tijden, gebiedende wijs, deelwoorden en aanvoegende wijs.
 - Altijd dezelfde zeven rijen voornaamwoorden; alternatieve vormen in dezelfde rij.
 - Scheidbare werkwoorden met beide schrijfwijzen en de vraagvorm.
+- Drie tabbladen: overzicht, tijden en overige vormen; eigenschappen van het werkwoord: hebben of zijn, scheidbaar, regelmatig of onregelmatig, overgankelijk.
 - Spraakinvoer van het werkwoord.
 - Werkt op telefoons en computers, in 13 interfacetalen, met 10 kleurthema’s in vier modi.
 
 ## Instellingen
 
-In het instellingenvenster staan de interfacetaal, het thema en de modus, en terugzetten naar de standaardwaarden.
+In de instellingen kies je welke tabbladen en eigenschappen worden getoond, de interfacetaal, het thema en de modus. Alles kan worden teruggezet naar de standaardwaarden.
 
 <img src="img/settings.png" alt="Instellingen" width="360">
 
