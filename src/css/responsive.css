@@ -35,6 +35,14 @@
 
 /* ---------- Desktop (992px+) ---------- */
 @media (min-width: 992px) {
+  :root {
+    --max-content-width: 992px;
+  }
+
+  .layout {
+    max-width: var(--max-content-width);
+  }
+
   h2 {
     font-size: 26px;
   }
