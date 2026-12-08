@@ -1,17 +1,37 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en" class="theme-warmorange-normal">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
     <title>Dutch Grammar: Verbs</title>
-    <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/icon_DGV_16x16.png" />
+    <meta property="og:title" content="Dutch Grammar: Verbs" />
+    <meta
+      property="og:description"
+      content="Practice Dutch verbs and grammar."
+    />
+    <meta property="og:url" content="https://oleksiypok.github.io/DGV/" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="assets/icons/icon_DGV_16x16.png"
+    />
     <script src="src/js/theme-boot.js"></script>
     <script type="module" src="src/js/main.js"></script>
     <link rel="stylesheet" href="src/css/main.css" />
   </head>
   <!-- DGV -->
   <body>
-    <svg width="0" height="0" style="position: absolute" aria-hidden="true" focusable="false">
+    <svg
+      width="0"
+      height="0"
+      style="position: absolute"
+      aria-hidden="true"
+      focusable="false"
+    >
       <symbol id="i-mic" viewBox="0 0 24 24">
         <rect x="9" y="2" width="6" height="12" rx="3" />
         <path d="M5 11a7 7 0 0 0 14 0M12 18v3M9 21h6" />
@@ -19,7 +39,15 @@
       <symbol id="i-mic-stop" viewBox="0 0 24 24">
         <rect x="7" y="2" width="6" height="10" rx="3" />
         <path d="M4 10a6 6 0 0 0 12 0M10 16v4M7 20h6" />
-        <rect x="15" y="14" width="7" height="7" rx="1.5" fill="currentColor" stroke="none" />
+        <rect
+          x="15"
+          y="14"
+          width="7"
+          height="7"
+          rx="1.5"
+          fill="currentColor"
+          stroke="none"
+        />
       </symbol>
       <symbol id="i-info" viewBox="0 0 24 24">
         <circle cx="12" cy="6.5" r="1.6" fill="currentColor" stroke="none" />
@@ -31,7 +59,9 @@
         <circle cx="12" cy="19" r="2" fill="currentColor" stroke="none" />
       </symbol>
       <symbol id="i-gear" viewBox="0 0 24 24">
-        <path d="M10.31 5.21L10.68 2.59L13.32 2.59L13.69 5.21L17.04 7.14L19.49 6.15L20.81 8.44L18.73 10.07L18.73 13.93L20.81 15.56L19.49 17.85L17.04 16.86L13.69 18.79L13.32 21.41L10.68 21.41L10.31 18.79L6.96 16.86L4.51 17.85L3.19 15.56L5.27 13.93L5.27 10.07L3.19 8.44L4.51 6.15L6.96 7.14Z" />
+        <path
+          d="M10.31 5.21L10.68 2.59L13.32 2.59L13.69 5.21L17.04 7.14L19.49 6.15L20.81 8.44L18.73 10.07L18.73 13.93L20.81 15.56L19.49 17.85L17.04 16.86L13.69 18.79L13.32 21.41L10.68 21.41L10.31 18.79L6.96 16.86L4.51 17.85L3.19 15.56L5.27 13.93L5.27 10.07L3.19 8.44L4.51 6.15L6.96 7.14Z"
+        />
         <circle cx="12" cy="12" r="2.8" />
       </symbol>
       <symbol id="i-mode-contrast" viewBox="0 0 24 24">
@@ -40,7 +70,9 @@
       </symbol>
       <symbol id="i-mode-normal" viewBox="0 0 24 24">
         <circle cx="12" cy="12" r="4" />
-        <path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+        <path
+          d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"
+        />
       </symbol>
       <symbol id="i-mode-evening" viewBox="0 0 24 24">
         <path d="M8 17a4 4 0 0 1 8 0" />
@@ -58,84 +90,211 @@
     <div class="scroll-container" id="scrollContainer">
       <div class="layout">
         <div class="titles-container" id="titlesContainer">
-          <img class="title-icon" id="titleIcon" src="assets/icons/icon_DGV_64x64.png" alt="Icon" />
+          <img
+            class="title-icon"
+            id="titleIcon"
+            src="assets/icons/icon_DGV_64x64.png"
+            alt="Icon"
+          />
           <div class="title-text" id="titleText">
             <h2>Dutch Grammar: Verbs</h2>
             <h6 id="version" class="version"></h6>
           </div>
 
-          <button type="button" class="menu-app-btn" id="menuBtn" aria-haspopup="menu" aria-expanded="false" aria-controls="appMenu" title="Menu" aria-label="Menu">
+          <button
+            type="button"
+            class="menu-app-btn"
+            id="menuBtn"
+            aria-haspopup="menu"
+            aria-expanded="false"
+            aria-controls="appMenu"
+            title="Menu"
+            aria-label="Menu"
+          >
             <svg aria-hidden="true"><use href="#i-dots" /></svg>
           </button>
           <div class="app-menu hidden" id="appMenu" role="menu">
-            <button type="button" class="app-menu-item" role="menuitem" data-action="help">
+            <button
+              type="button"
+              class="app-menu-item"
+              role="menuitem"
+              data-action="help"
+            >
               <span id="menuHelpText">Information</span>
             </button>
-            <button type="button" class="app-menu-item" role="menuitem" data-action="settings">
+            <button
+              type="button"
+              class="app-menu-item"
+              role="menuitem"
+              data-action="settings"
+            >
               <span id="menuSettingsText">Settings</span>
             </button>
-            <button type="button" class="app-menu-item" role="menuitem" data-action="about">
+            <button
+              type="button"
+              class="app-menu-item"
+              role="menuitem"
+              data-action="about"
+            >
               <span id="menuAboutText">About</span>
             </button>
           </div>
         </div>
         <h5>
-          <a class="author-link" href="mailto:Oleksii.Pokormiakho.job@gmail.com">Oleksii Pokormiakho</a>
+          <a class="author-link" href="mailto:Oleksii.Pokormiakho.job@gmail.com"
+            >Oleksii Pokormiakho</a
+          >
         </h5>
 
         <div class="setting-row" id="settingsRow">
           <div class="setting-buttons">
-            <button type="button" class="help-app-btn" id="helpAppBtn" title="Information" aria-label="Information">
+            <button
+              type="button"
+              class="help-app-btn"
+              id="helpAppBtn"
+              title="Information"
+              aria-label="Information"
+            >
               <span class="framed-icon">
                 <svg aria-hidden="true"><use href="#i-info" /></svg>
               </span>
             </button>
-            <button type="button" class="settings-app-btn" id="settingsAppBtn" title="Settings" aria-label="Settings">
+            <button
+              type="button"
+              class="settings-app-btn"
+              id="settingsAppBtn"
+              title="Settings"
+              aria-label="Settings"
+            >
               <span class="framed-icon">
                 <svg aria-hidden="true"><use href="#i-gear" /></svg>
               </span>
             </button>
           </div>
-          <button type="button" class="mode-app-btn" id="themaModeBtn" title="Mode" aria-label="Mode">
+          <button
+            type="button"
+            class="mode-app-btn"
+            id="themaModeBtn"
+            title="Mode"
+            aria-label="Mode"
+          >
             <span class="mode-icon" id="themaModeIcon"></span>
           </button>
         </div>
 
         <div class="section-block-source">
-          <form class="search-row" id="searchForm" role="search" autocomplete="off">
-            <input type="text" id="verbInput" class="verb-input" lang="nl" autocomplete="off" maxlength="60" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="search" placeholder="Dutch verb" aria-label="Dutch verb" />
-            <button type="button" id="micBtn" class="icon-btn mic-btn" title="Voice input" aria-label="Voice input">
-              <svg class="ico ico-mic" aria-hidden="true"><use href="#i-mic" /></svg>
-              <svg class="ico ico-stop" aria-hidden="true"><use href="#i-mic-stop" /></svg>
+          <form
+            class="search-row"
+            id="searchForm"
+            role="search"
+            autocomplete="off"
+          >
+            <input
+              type="text"
+              id="verbInput"
+              class="verb-input"
+              lang="nl"
+              autocomplete="off"
+              maxlength="60"
+              autocapitalize="none"
+              autocorrect="off"
+              spellcheck="false"
+              enterkeyhint="search"
+              placeholder="Dutch verb"
+              aria-label="Dutch verb"
+            />
+            <button
+              type="button"
+              id="micBtn"
+              class="icon-btn mic-btn"
+              title="Voice input"
+              aria-label="Voice input"
+            >
+              <svg class="ico ico-mic" aria-hidden="true">
+                <use href="#i-mic" />
+              </svg>
+              <svg class="ico ico-stop" aria-hidden="true">
+                <use href="#i-mic-stop" />
+              </svg>
             </button>
-            <button type="submit" id="searchBtn" class="search-btn">Search</button>
+            <button type="submit" id="searchBtn" class="search-btn">
+              Search
+            </button>
           </form>
         </div>
 
         <div class="verb-choice" id="verbChoice"></div>
 
         <div class="view-tabs" id="viewTabs" role="tablist">
-          <button type="button" class="view-tab active" role="tab" data-view="overzicht" aria-selected="true">Overzicht</button>
-          <button type="button" class="view-tab" role="tab" data-view="tijden" aria-selected="false">Tijden</button>
-          <button type="button" class="view-tab" role="tab" data-view="overig" aria-selected="false">Overig</button>
+          <button
+            type="button"
+            class="view-tab active"
+            role="tab"
+            data-view="overzicht"
+            aria-selected="true"
+          >
+            Overzicht
+          </button>
+          <button
+            type="button"
+            class="view-tab"
+            role="tab"
+            data-view="tijden"
+            aria-selected="false"
+          >
+            Tijden
+          </button>
+          <button
+            type="button"
+            class="view-tab"
+            role="tab"
+            data-view="overig"
+            aria-selected="false"
+          >
+            Overig
+          </button>
         </div>
 
         <div class="verb-panel" id="verbPanel" aria-live="polite"></div>
 
         <div class="developer" id="developer">
-          <button type="button" id="developerPathBtn" title="Path to this page">Path</button>
-          <button type="button" id="developerClearBtn" title="Clear the saved settings of this app">Clear LS</button>
+          <button type="button" id="developerPathBtn" title="Path to this page">
+            Path
+          </button>
+          <button
+            type="button"
+            id="developerClearBtn"
+            title="Clear the saved settings of this app"
+          >
+            Clear LS
+          </button>
         </div>
       </div>
 
       <div class="snap-spacer" id="mainSnapSpacer" aria-hidden="true"></div>
     </div>
 
-    <div id="helpAppModal" class="app-modal hidden" role="dialog" aria-modal="true" aria-labelledby="helpTitle">
+    <div
+      id="helpAppModal"
+      class="app-modal hidden"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="helpTitle"
+    >
       <div class="app-modal-content">
         <div class="app-modal-header">
-          <h2 class="app-modal-title" id="helpTitle" data-app="DGV">Information</h2>
-          <button type="button" id="helpAppCloseBtn" class="app-modal-close-btn" title="Close" aria-label="Close">✕</button>
+          <h2 class="app-modal-title" id="helpTitle" data-app="DGV">
+            Information
+          </h2>
+          <button
+            type="button"
+            id="helpAppCloseBtn"
+            class="app-modal-close-btn"
+            title="Close"
+            aria-label="Close"
+          >
+            ✕
+          </button>
         </div>
         <div class="app-modal-body help-body" id="helpBody">
           <div id="helpAppContent"></div>
@@ -143,64 +302,198 @@
       </div>
     </div>
 
-    <div id="aboutAppModal" class="app-modal hidden" role="dialog" aria-modal="true" aria-labelledby="aboutTitle">
+    <div
+      id="aboutAppModal"
+      class="app-modal hidden"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="aboutTitle"
+    >
       <div class="app-modal-content">
         <div class="app-modal-header">
           <h2 class="app-modal-title" id="aboutTitle" data-app="DGV">About</h2>
-          <button type="button" id="aboutAppCloseBtn" class="app-modal-close-btn" title="Close" aria-label="Close">✕</button>
+          <button
+            type="button"
+            id="aboutAppCloseBtn"
+            class="app-modal-close-btn"
+            title="Close"
+            aria-label="Close"
+          >
+            ✕
+          </button>
         </div>
         <div class="app-modal-body about-body">
-          <img class="about-icon" src="assets/icons/icon_DGV_64x64.png" alt="" />
+          <img
+            class="about-icon"
+            src="assets/icons/icon_DGV_64x64.png"
+            alt=""
+          />
           <div class="about-name">Dutch Grammar: Verbs</div>
           <div class="about-version" id="aboutVersion"></div>
-          <p class="about-description" id="aboutDescription">Shows the forms of a Dutch verb in all tenses.</p>
+          <p class="about-description" id="aboutDescription">
+            Shows the forms of a Dutch verb in all tenses.
+          </p>
           <p class="about-author">
-            <a class="about-link" href="https://woordenlijst.org" target="_blank" rel="noopener noreferrer">Woordenlijst.org</a> © Nederlandse Taalunie
+            <a
+              class="about-link"
+              href="https://woordenlijst.org"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Woordenlijst.org</a
+            >
+            © Nederlandse Taalunie
           </p>
           <p class="about-author">
             <span id="aboutAuthorLabel">Author</span>:
-            <a class="about-link" href="mailto:Oleksii.Pokormiakho.job@gmail.com">Oleksii Pokormiakho</a>
+            <a
+              class="about-link"
+              href="mailto:Oleksii.Pokormiakho.job@gmail.com"
+              >Oleksii Pokormiakho</a
+            >
           </p>
           <p class="about-author">
-            <a class="about-link" href="https://www.linkedin.com/in/oleksii-pokormiakho/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a
+              class="about-link"
+              href="https://www.linkedin.com/in/oleksii-pokormiakho/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >LinkedIn</a
+            >
           </p>
         </div>
       </div>
     </div>
 
-    <div id="settingsAppModal" class="app-modal hidden" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+    <div
+      id="settingsAppModal"
+      class="app-modal hidden"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="settingsTitle"
+    >
       <div class="app-modal-content">
         <div class="app-modal-header">
-          <h2 class="app-modal-title" id="settingsTitle" data-app="DGV">Settings</h2>
-          <button type="button" id="settingsAppCloseBtn" class="app-modal-close-btn" title="Close" aria-label="Close">✕</button>
+          <h2 class="app-modal-title" id="settingsTitle" data-app="DGV">
+            Settings
+          </h2>
+          <button
+            type="button"
+            id="settingsAppCloseBtn"
+            class="app-modal-close-btn"
+            title="Close"
+            aria-label="Close"
+          >
+            ✕
+          </button>
         </div>
         <div class="app-modal-body-wrap">
-          <div class="step-badge step-badge-settings" id="stepBadgeSettings" aria-hidden="true"></div>
-          <div class="scroll-hint scroll-hint-left" id="scrollHintLeft" aria-hidden="true"><span class="hint-up"></span><span class="hint-down"></span></div>
-          <div class="scroll-hint scroll-hint-right" id="scrollHintRight" aria-hidden="true"><span class="hint-up"></span><span class="hint-down"></span></div>
+          <div
+            class="step-badge step-badge-settings"
+            id="stepBadgeSettings"
+            aria-hidden="true"
+          ></div>
+          <div
+            class="scroll-hint scroll-hint-left"
+            id="scrollHintLeft"
+            aria-hidden="true"
+          >
+            <span class="hint-up"></span><span class="hint-down"></span>
+          </div>
+          <div
+            class="scroll-hint scroll-hint-right"
+            id="scrollHintRight"
+            aria-hidden="true"
+          >
+            <span class="hint-up"></span><span class="hint-down"></span>
+          </div>
           <div class="app-modal-body" id="settingsBody">
             <div id="settingsAppContent" class="settings-app-content">
               <div class="interface-wrapper options-wrapper">
                 <div class="option-title" id="tabsLabel">Tabs</div>
                 <div class="option-list">
-                  <label class="option-row"><input type="checkbox" class="option-checkbox" data-group="tabs" data-key="overzicht" checked /><span>Overzicht</span></label>
-                  <label class="option-row"><input type="checkbox" class="option-checkbox" data-group="tabs" data-key="tijden" checked /><span>Tijden</span></label>
-                  <label class="option-row"><input type="checkbox" class="option-checkbox" data-group="tabs" data-key="overig" checked /><span>Overig</span></label>
+                  <label class="option-row"
+                    ><input
+                      type="checkbox"
+                      class="option-checkbox"
+                      data-group="tabs"
+                      data-key="overzicht"
+                      checked
+                    /><span>Overzicht</span></label
+                  >
+                  <label class="option-row"
+                    ><input
+                      type="checkbox"
+                      class="option-checkbox"
+                      data-group="tabs"
+                      data-key="tijden"
+                      checked
+                    /><span>Tijden</span></label
+                  >
+                  <label class="option-row"
+                    ><input
+                      type="checkbox"
+                      class="option-checkbox"
+                      data-group="tabs"
+                      data-key="overig"
+                      checked
+                    /><span>Overig</span></label
+                  >
                 </div>
               </div>
               <div class="interface-wrapper options-wrapper">
                 <div class="option-title" id="overzichtLabel">Overzicht</div>
                 <div class="option-list">
-                  <label class="option-row"><input type="checkbox" class="option-checkbox" data-group="items" data-key="auxiliary" checked /><span>hulpwerkwoord</span></label>
-                  <label class="option-row"><input type="checkbox" class="option-checkbox" data-group="items" data-key="separable" checked /><span>scheidbaar</span></label>
-                  <label class="option-row"><input type="checkbox" class="option-checkbox" data-group="items" data-key="regularity" checked /><span>regelmatig / onregelmatig</span></label>
-                  <label class="option-row"><input type="checkbox" class="option-checkbox" data-group="items" data-key="transitive" checked /><span>overgankelijk</span></label>
+                  <label class="option-row"
+                    ><input
+                      type="checkbox"
+                      class="option-checkbox"
+                      data-group="items"
+                      data-key="auxiliary"
+                      checked
+                    /><span>hulpwerkwoord</span></label
+                  >
+                  <label class="option-row"
+                    ><input
+                      type="checkbox"
+                      class="option-checkbox"
+                      data-group="items"
+                      data-key="separable"
+                      checked
+                    /><span>scheidbaar</span></label
+                  >
+                  <label class="option-row"
+                    ><input
+                      type="checkbox"
+                      class="option-checkbox"
+                      data-group="items"
+                      data-key="regularity"
+                      checked
+                    /><span>regelmatig / onregelmatig</span></label
+                  >
+                  <label class="option-row"
+                    ><input
+                      type="checkbox"
+                      class="option-checkbox"
+                      data-group="items"
+                      data-key="transitive"
+                      checked
+                    /><span>overgankelijk</span></label
+                  >
                 </div>
               </div>
               <div class="interface-wrapper">
                 <div class="interface-group" id="uiLanguageWrapper">
-                  <label for="uiLangSelect" id="uiLangLabel" class="label-interface">Interface</label>
-                  <select class="interface-select" id="uiLangSelect" title="Select interface language">
+                  <label
+                    for="uiLangSelect"
+                    id="uiLangLabel"
+                    class="label-interface"
+                    >Interface</label
+                  >
+                  <select
+                    class="interface-select"
+                    id="uiLangSelect"
+                    title="Select interface language"
+                  >
                     <option value="ar">العربية</option>
                     <option value="cs">Čeština</option>
                     <option value="de">Deutsch</option>
@@ -217,12 +510,27 @@
                   </select>
                 </div>
                 <div class="thema-group" id="themaGroup">
-                  <label for="themaSelect" id="labelThema" class="label-thema">Theme</label>
-                  <select id="themaSelect" class="thema-select" title="Select theme"></select>
+                  <label for="themaSelect" id="labelThema" class="label-thema"
+                    >Theme</label
+                  >
+                  <select
+                    id="themaSelect"
+                    class="thema-select"
+                    title="Select theme"
+                  ></select>
                 </div>
                 <div class="thema-group thema-mode-group" id="themaModeGroup">
-                  <label for="themaModeSelect" id="labelThemaMode" class="label-thema">Mode</label>
-                  <select id="themaModeSelect" class="thema-select" title="Select theme mode">
+                  <label
+                    for="themaModeSelect"
+                    id="labelThemaMode"
+                    class="label-thema"
+                    >Mode</label
+                  >
+                  <select
+                    id="themaModeSelect"
+                    class="thema-select"
+                    title="Select theme mode"
+                  >
                     <option value="contrast">Contrast</option>
                     <option value="normal" selected>Normal</option>
                     <option value="evening">Evening</option>
@@ -231,13 +539,26 @@
                 </div>
               </div>
               <div class="reset-settings-group" id="resetSettingsGroup">
-                <button type="button" class="reset-settings-btn" id="resetSettingsBtn" title="Reset to default settings">
-                  <svg class="ico" aria-hidden="true"><use href="#i-reset" /></svg>
+                <button
+                  type="button"
+                  class="reset-settings-btn"
+                  id="resetSettingsBtn"
+                  title="Reset to default settings"
+                >
+                  <svg class="ico" aria-hidden="true">
+                    <use href="#i-reset" />
+                  </svg>
                 </button>
-                <span class="reset-settings-text" id="resetSettingsText">Reset defaults</span>
+                <span class="reset-settings-text" id="resetSettingsText"
+                  >Reset defaults</span
+                >
               </div>
             </div>
-            <div class="snap-spacer" id="settingsSnapSpacer" aria-hidden="true"></div>
+            <div
+              class="snap-spacer"
+              id="settingsSnapSpacer"
+              aria-hidden="true"
+            ></div>
           </div>
         </div>
       </div>
