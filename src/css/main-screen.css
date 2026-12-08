@@ -86,3 +86,8 @@
   stroke-linecap: round;
   stroke-linejoin: round;
 }
+
+/* Same gap under the second line as between the blocks */
+.setting-row {
+  margin-bottom: var(--block-gap);
+}

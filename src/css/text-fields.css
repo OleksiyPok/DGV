@@ -1,7 +1,6 @@
 /* ---------- Search row: verb field, microphone, "Search" ---------- */
 .section-block-source {
   width: 100%;
-  padding-top: 8px;
 }
 .search-row {
   display: flex;
